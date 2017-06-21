@@ -1,12 +1,12 @@
-	• Because we all work in strings
-		○ Almost all interfaces work on a single elemental type - the string.
-		○ When an interface prompts for a dollar amount the first business rule we have is to ensure that the string the user typed in something that is convertible to a decimal
-		○ Validation of even non-string types are often done with string functions - regular expressions, and string length for example
-		○ But current patterns split that rule (SoC) into a category away from a "business rule" 
-			§ input validation vs model validation in MVC (data annotations, idataerrorinfo)
-			§ Binding validation vs IDataErrorInfo in WPF/MVVM
-			§ Why do we do this?
-				□ It's not because we can't logically consider this first rule is a business rule - it's because of a limitation with our choice of programming language or tool (DD-SoC)!
+# Because we all work in strings
+* Almost all interfaces work on a single elemental type - the string.
+* When an interface prompts for a dollar amount the first business rule we have is to ensure that the string the user typed in something that is convertible to a decimal
+* Validation of even non-string types are often done with string functions - regular expressions, and string length for example
+* But current patterns split that rule (SoC) into a category away from a "business rule" 
+* Input validation vs model validation in MVC (data annotations, idataerrorinfo)
+* Binding validation vs IDataErrorInfo in WPF/MVVM
+* Why do we do this?
+* * It's not because we can't logically consider this first rule is a business rule - it's because of a limitation with our choice of programming language or tool (DD-SoC)!
 					® A "decimal" c# type cannot store input like "blah blah" - 
 		○ Dual Storage
 			§ We address this problem by storing it's values in both the native exposed type and a backing string type.  This allows the initial conversion to be considered a business rule and avoid an artificial SoC.
