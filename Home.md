@@ -1,4 +1,5 @@
-# Because we all work in strings
+
+## Because we all work in strings
 * Almost all interfaces work on a single elemental type - the string.
 * When an interface prompts for a dollar amount the first business rule we have is to ensure that the string the user typed in something that is convertible to a decimal
 * Validation of even non-string types are often done with string functions - regular expressions, and string length for example
