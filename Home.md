@@ -9,8 +9,9 @@
 				□ It's not because we can't logically consider this first rule is a business rule - it's because of a limitation with our choice of programming language or tool (DD-SoC)!
 					® A "decimal" c# type cannot store input like "blah blah" - 
 		○ Dual Storage
-			§ Decaf addresses this problem by storing it's values in both the native exposed type and a backing string type.  This allows the initial conversion to be considered a business rule and avoid an artificial SoC.
+			§ We address this problem by storing it's values in both the native exposed type and a backing string type.  This allows the initial conversion to be considered a business rule and avoid an artificial SoC.
 	• Fluent and referable business rules in code:
+		○ 
 		○ Business rules are written right where you'd expect to find them
 			§ No attribute definitions to track down
 			§ No need to track down entirely separate existing attributes (built in attributes are all available with "Assert" and extension methods can be written for custom rules
