@@ -32,5 +32,6 @@
         * Our chosen tool or language has a deficiency that doesn't allow us to structure our code in a more logical fashion, so we invent a new division
         * Why don't we instead address the deficiency instead of making up a new "concern"?
 * There are multiple aspects of separation, both physical and logical.  Location, Domain, Task, ETC.  Why is the physical separation always given precedence?
+    * Is a unique constraint in a database not a business rule?
 ## Dual modes
 * Class and property has both a system name, ie FirstName, and a human name, ie "First Name", so that error messages can match the interface type (WCF vs Web UI for example).
